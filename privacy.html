@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Photos MCP — Privacy Policy</title>
+<meta name="description" content="Privacy policy of Photos MCP, a personal Google Photos tool run by Nicola Pandolfi for his own library.">
+<link rel="canonical" href="https://nqwrc.github.io/privacy.html">
+<meta name="theme-color" content="#0b0e14">
+<style>
+  :root {
+    --bg: #0b0e14;
+    --text: #f0f6fc;
+    --muted: #a3aebc;
+    --border: rgba(255, 255, 255, 0.11);
+    --accent: #58a6ff;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html { background: var(--bg); color-scheme: dark; }
+  body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif;
+    font-size: 16px;
+    line-height: 1.65;
+  }
+  main { max-width: 720px; margin: 0 auto; padding: 56px 16px 64px; }
+  h1 { font-size: 1.9rem; line-height: 1.25; margin-bottom: 6px; }
+  h2 { font-size: 1.1rem; margin: 32px 0 8px; }
+  p, li { color: var(--muted); }
+  p + p { margin-top: 10px; }
+  ul { padding-left: 20px; }
+  li + li { margin-top: 4px; }
+  code { font-family: ui-monospace, monospace; font-size: 0.9em; color: var(--text); }
+  a { color: var(--accent); }
+  .meta { color: var(--muted); font-size: 0.9rem; }
+  footer { margin-top: 48px; padding-top: 16px; border-top: 1px solid var(--border); font-size: 0.9rem; color: var(--muted); }
+</style>
+</head>
+<body>
+<main>
+  <h1>Photos MCP — Privacy Policy</h1>
+  <p class="meta">Last updated: 2026-10-07</p>
+
+  <h2>What this app is</h2>
+  <p>Photos MCP is a personal tool run by Nicola Pandolfi. It connects his own Google Photos library to AI assistants on his own computer, so he can pick photos, download them and organise albums. It is not offered to the public, and its only user is its owner.</p>
+
+  <h2>Google data it accesses</h2>
+  <p>With the account holder's consent, the app requests these Google Photos scopes:</p>
+  <ul>
+    <li><code>photospicker.mediaitems.readonly</code>: reads only the photos and videos the user selects in the Google Photos picker.</li>
+    <li><code>photoslibrary.appendonly</code>: uploads new media to the user's library.</li>
+    <li><code>photoslibrary.readonly.appcreateddata</code> and <code>photoslibrary.edit.appcreateddata</code>: read and organise only the albums and media this app created.</li>
+  </ul>
+
+  <h2>How the data is used</h2>
+  <p>Selected photos are downloaded to the owner's own computer and filed there. Nothing is sent to any server operated by the developer, because there is none: the app runs locally. Data is not sold, shared with third parties, used for advertising, or used to train AI models.</p>
+  <p>The OAuth tokens are stored only in Windows Credential Manager on the owner's computer.</p>
+  <p>The use and transfer of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
+
+  <h2>Retention and deletion</h2>
+  <p>Downloaded photos stay on the owner's computer until he deletes them. Access can be revoked at any time from <a href="https://myaccount.google.com/permissions">Google Account permissions</a>, which also invalidates the stored tokens.</p>
+
+  <h2>Contact</h2>
+  <p>Questions about this policy: <a href="mailto:nicola.pandolfi@proton.me">nicola.pandolfi@proton.me</a>.</p>
+
+  <footer>
+    Nicola Pandolfi &middot; P.IVA 02833300391 &middot; Ravenna, Italy &middot; <a href="https://nqwrc.github.io/">nqwrc.github.io</a>
+  </footer>
+</main>
+</body>
+</html>

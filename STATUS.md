@@ -3,7 +3,7 @@
 state: next
 goal: G4
 remote: github-public
-updated: 2026-09-27
+updated: 2026-10-07
 stale-after-days: 30
 
 ## kpi
@@ -13,6 +13,7 @@ None - static landing page; live or not is binary, nothing to measure over time.
 - Live at https://nqwrc.github.io/: one static index.html plus og.jpg, no build step
 - Eight projects in two sections (four data/domain, four tools), translucent glass cards over a Keplerian orrery hero
 - GoatCounter for cookieless page-view tracking; static frame under prefers-reduced-motion
+- privacy.html: privacy policy of Photos MCP, linked from its Google OAuth consent screen - keep the URL stable
 
 ## next
 - History contains commits quoting private career documents; rewrite decision pending (owner)
