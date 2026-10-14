@@ -1,9 +1,9 @@
 # status
 
 state: next
-goal: G4
+goal: G1
 remote: github-public
-updated: 2026-10-07
+updated: 2026-10-14
 stale-after-days: 30
 
 ## kpi
